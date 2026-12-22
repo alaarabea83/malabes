@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="علاء ستور - متجر ملابس عصري بأفضل الأسعار. تسوق أحدث تشكيلات الملابس للرجال والنساء.">
+  <title>علاء ستور | Alaa Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="الصفحة الرئيسية">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">علاء <span class="logo-accent">ستور</span></span>
+      </a>
+
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link">الرئيسية</a>
+        <a href="#products" class="nav-link">المنتجات</a>
+        <a href="#features" class="nav-link">مميزاتنا</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" aria-label="سلة التسوق" aria-haspopup="dialog">
+        <span class="cart-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 6h15l-1.5 9h-13z"></path>
+            <circle cx="9" cy="20" r="1.5"></circle>
+            <circle cx="18" cy="20" r="1.5"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+        </span>
+        <span class="cart-label">سلة التسوق</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="قائمة الموبايل">
+      <a href="#hero" class="mobile-nav-link">الرئيسية</a>
+      <a href="#products" class="mobile-nav-link">المنتجات</a>
+      <a href="#features" class="mobile-nav-link">مميزاتنا</a>
+      <a href="#contact" class="mobile-nav-link">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=80" alt="" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">مجموعة حصرية لموسم 2026</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">تشكيلة الشتاء</span>
+        <span class="hero-title-line accent">الجديدة وصلت</span>
+      </h1>
+      <p class="hero-sub">اكتشف أحدث صيحات الموضة بجودة عالية وأسعار تناسب الجميع. ستايلك يبدأ من هنا.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary" id="shopNowBtn">
+          <span>تسوق الآن</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: scaleX(-1);">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#features" class="btn btn-outline-light">لماذا علاء ستور؟</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">+500</span>
+          <span class="stat-label">عميل سعيد</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">جودة مضمونة</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">دعم متواصل</span>
+        </div>
+      </div>
+    </div>
+    <a href="#products" class="hero-scroll" aria-label="النزول للأسفل">
+      <span>اكتشف المزيد</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </a>
+  </section>
+  <!-- Products -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">اختياراتنا لك</p>
+        <h2 class="section-title">أحدث <span class="accent">المنتجات</span></h2>
+        <p class="section-sub">قطع مختارة بعناية لتمنحك إطلالة مميزة في كل مناسبة</p>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="تي شيرت أبيض" loading="lazy">
+            <span class="product-badge">الأكثر مبيعاً</span>
+            <button class="quick-view" data-name="تي شيرت أبيض" aria-label="عرض سريع لتي شيرت أبيض">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">تي شيرت</p>
+            <h3 class="product-name">تي شيرت أبيض</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">350</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="تي شيرت أبيض" data-price="350">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1523205771623-e0faa4d2813d?auto=format&fit=crop&w=800&q=80" alt="جاكيت جينز" loading="lazy">
+            <span class="product-badge badge-new">جديد</span>
+            <button class="quick-view" data-name="جاكيت جينز" aria-label="عرض سريع لجاكيت جينز">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">جاكيت</p>
+            <h3 class="product-name">جاكيت جينز</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">900</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="جاكيت جينز" data-price="900">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80" alt="هودي أسود" loading="lazy">
+            <button class="quick-view" data-name="هودي أسود" aria-label="عرض سريع لهودي أسود">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">هودي</p>
+            <h3 class="product-name">هودي أسود</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">750</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="هودي أسود" data-price="750">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80" alt="بنطلون جينز" loading="lazy">
+            <button class="quick-view" data-name="بنطلون جينز" aria-label="عرض سريع لبنطلون جينز">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">بنطلون</p>
+            <h3 class="product-name">بنطلون جينز</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">650</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="بنطلون جينز" data-price="650">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80" alt="قميص كروهات" loading="lazy">
+            <button class="quick-view" data-name="قميص كروهات" aria-label="عرض سريع لقميص كروهات">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">قميص</p>
+            <h3 class="product-name">قميص كروهات</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">450</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="قميص كروهات" data-price="450">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80" alt="فستان صيفي" loading="lazy">
+            <span class="product-badge badge-soft">عرض خاص</span>
+            <button class="quick-view" data-name="فستان صيفي" aria-label="عرض سريع لفستان صيفي">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">فستان</p>
+            <h3 class="product-name">فستان صيفي</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">800</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="فستان صيفي" data-price="800">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80" alt="كاب" loading="lazy">
+            <button class="quick-view" data-name="كاب" aria-label="عرض سريع لكاب">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">إكسسوار</p>
+            <h3 class="product-name">كاب</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">200</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="كاب" data-price="200">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="حذاء رياضي" loading="lazy">
+            <span class="product-badge">ترند</span>
+            <button class="quick-view" data-name="حذاء رياضي" aria-label="عرض سريع لحذاء رياضي">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+            </button>
+          </div>
+          <div class="product-body">
+            <p class="product-category">أحذية</p>
+            <h3 class="product-name">حذاء رياضي</h3>
+            <div class="product-bottom">
+              <p class="product-price"><span class="price-num">1200</span> <span class="price-currency">جنيه</span></p>
+              <button class="btn-add" data-name="حذاء رياضي" data-price="1200">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                <span>أضف للسلة</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-head section-head-light">
+        <p class="section-eyebrow">ليه تشتري مننا؟</p>
+        <h2 class="section-title">مميزاتنا <span class="accent">تفرق معاك</span></h2>
+        <p class="section-sub">نهتم بأدق التفاصيل علشان تجربة تسوق سهلة ومريحة من أول ضغطة لحد ما الطلب يوصلك</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+              <path d="M16 8h4l3 5v3h-7V8z"></path>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <h3 class="feature-title">شحن سريع</h3>
+          <p class="feature-text">نوصل طلبك لحد باب بيتك في أسرع وقت وبأمان تام لكل المحافظات.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+              <rect x="7" y="9" width="14" height="10" rx="2"></rect>
+              <circle cx="14" cy="14" r="2"></circle>
+            </svg>
+          </div>
+          <h3 class="feature-title">دفع عند الاستلام</h3>
+          <p class="feature-text">اطلب براحتك وادفع كاش عند استلام الطلب. تسوق من غير أي قلق.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              <polyline points="12 7 12 12 15 15"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title">استرجاع مجاني</h3>
+          <p class="feature-text">مش مناسب؟ تقدر تسترجع أو تستبدل المنتج بسهولة خلال 14 يوم.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="promo">
+    <div class="container promo-inner">
+      <div class="promo-text">
+        <p class="promo-eyebrow">عرض لفترة محدودة</p>
+        <h2 class="promo-title">خصم يصل إلى <span class="accent">30%</span> على التشكيلة الجديدة</h2>
+        <p class="promo-sub">اغتنم الفرصة وكن من أوائل من يحصلون على قطع الشتاء المميزة.</p>
+      </div>
+      <a href="#products" class="btn btn-primary btn-promo">تسوق العرض</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="#">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">علاء <span class="logo-accent">ستور</span></span>
+        </a>
+        <p class="footer-about">وجهتك الأولى للموضة العصرية. نقدم لك أفضل الملابس بجودة عالية وأسعار تنافسية لتظهر بأفضل إطلالة.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/201000000000" class="social-link" aria-label="واتساب" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/" class="social-link" aria-label="فيسبوك" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-link" aria-label="انستجرام" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.848 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#products">المنتجات</a></li>
+          <li><a href="#features">مميزاتنا</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">تواصل معنا</h4>
+        <ul class="footer-contact">
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </span>
+            <span>القاهرة، مصر - شارع التحرير، وسط البلد</span>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.21 19.79 19.79 0 0 1 1.61 3.54 2 2 0 0 1 3.6 1.34h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9A16 16 0 0 0 14 15.09l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </span>
+            <a href="https://wa.me/201000000000" class="footer-phone" dir="ltr">+20 100 000 0000</a>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </span>
+            <span>يومياً من 10 صباحاً - 11 مساءً</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 علاء ستور. جميع الحقوق محفوظة.</p>
+      <p class="footer-note">صُنع بكل حب ❤️</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة التسوق" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="vertical-align:-4px; margin-left:8px;"><path d="M6 6h15l-1.5 9h-13z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M6 6L5 3H2"></path></svg>
+        سلة التسوق
+      </h3>
+      <button class="cart-close" id="cartClose" aria-label="إغلاق السلة">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty-icon" aria-hidden="true">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-13z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M6 6L5 3H2"></path></svg>
+        </div>
+        <p class="cart-empty-title">سلتك فاضية</p>
+        <p class="cart-empty-text">ابدأ التسوق وأضف منتجاتك المفضلة</p>
+        <a href="#products" class="btn btn-primary btn-sm" id="emptyCartShop">تسوق الآن</a>
+      </div>
+      <ul class="cart-list" id="cartList" aria-label="المنتجات في السلة"></ul>
+    </div>
+    <div class="cart-drawer-footer" id="cartFooter">
+      <div class="cart-total-row">
+        <span>الإجمالي</span>
+        <span class="cart-total-value"><span id="cartTotal">0</span> جنيه</span>
+      </div>
+      <p class="cart-shipping-note">الشحن يُحسب عند إتمام الطلب</p>
+      <a href="https://wa.me/201000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D8%AA%D9%85%D8%A7%D9%85%20%D8%B7%D9%84%D8%A8%D9%8A%20%D9%85%D9%86%20%D8%B9%D9%84%D8%A7%D8%A1%20%D8%B3%D8%AA%D9%88%D8%B1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" id="checkoutBtn">
+        إتمام الطلب عبر واتساب
+      </a>
+    </div>
+  </aside>
+
+  <!-- Toast / Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
